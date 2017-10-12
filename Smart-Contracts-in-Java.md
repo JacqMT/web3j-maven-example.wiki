@@ -1,5 +1,5 @@
 # Creating Contracts
-## Smart Contracts with Solididty
+## Smart Contracts with Solidity
 ### Creating the Contract
 Creating the Contract
 First, create a new file called "Greeter.sol" in a new directory called _/contracts/solidity_ in your project and save it with the following content:
