@@ -1,5 +1,5 @@
 # Background
-Ether is one of the accepted denominations of Ethereum, and is the fuel for transactions. Ether is always associated with a wallet and address, which can be stored locally in a JSON file, which is the result of the section covering [wallet creation](generating-a-wallet).
+Ether is one of the accepted denominations of Ethereum, and is the fuel for transactions. Ether is always associated with a wallet and address, which can be stored locally in a JSON file, which is the result of the section covering [wallet creation](Generating-a-Wallet-for-Ether-Transactions).
 
 # Obtaining Ether in the 'Real World'
 There are only two ways to obtain Ether for real transactions.
