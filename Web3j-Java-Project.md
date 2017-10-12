@@ -20,6 +20,8 @@ public class VersionFinder {
 ```
 Start up a local Ethereum node using [these instructions](Running-an-Ethereum-Node-Locally), then try running the above code. You should see something like this in the console of IntelliJ.
 
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/VersionFinder%20Output.png?raw=true)
+
 Great success!
 
 # Sending Funds
@@ -44,7 +46,11 @@ public static void main(String[] args) throws Exception {
 ```
 You can now run this program where the first argument to the main method is the password to your wallet file created [here](Generating-a-Wallet-for-Ether-Transactions). Remember to have your [node running locally](Running-an-Ethereum-Node-Locally), as the `HTTPService` will still be pointing to `http://localhost:8545` by default. You should see the below entry appear in your console log for your node.
 
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Sending%20Funds%20Local%20Node%20Log.png?raw=true)
+
 Once the transfer is complete, you should see something similar to the below in the console log for IntelliJ.
+
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Sending%20Funds%20Output.png?raw=true)
 
 # Creating Contracts
 The next step is to be able to use Solidity to create contract models, transform them into Java classes, and to utilise them in our project. See [Creating Contracts in a Java Project](smart-contracts-in-java) to continue.
