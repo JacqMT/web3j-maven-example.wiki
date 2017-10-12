@@ -6,12 +6,12 @@ Here I'll be including all the notes that I took in the workshop I attended that
 So without further ado, let's get started!
 
 # Getting to Grips with Ethereum
-* [Setting up Infura](setting-up-infura)
-* [Running an Etherum Node Locally](local-ethereum-node)
-* [Generating a Wallet](generating-a-wallet)
+* [Setting up Infura](Setting-up-an-Infura-Account)
+* [Running an Etherum Node Locally](Running-an-Ethereum-Node-Locally)
+* [Generating a Wallet](Generating-a-Wallet-for-Ether-Transactions)
 * [Introduction to Ether](ethereum-and-ether)
-* [Monitoring Ether Activity](monitoring-ether)
+* [Monitoring Ether Activity](Monitoring-Ether-Transaction-Activity)
 
 # Web3j
-* [Introducing Web3j](web3j-introduction)
+* [Introducing Web3j](Introduction-to-Web3j)
 * [Building a Web3j Project](web3j-java-project)
