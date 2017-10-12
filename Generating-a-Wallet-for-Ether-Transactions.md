@@ -1,4 +1,3 @@
-# Generating a Wallet
 Install the web3j CLI tools. On OSX you can do this by using the command `brew tap web3j/web3j && brew install web3j`. Otherwise, the tools are available [here](https://github.com/web3j/web3j/releases/) as a downloadable ZIP.
 
 Now it is easy to create a wallet to store your Ether. Simply run `web3j wallet create` in your terminal and follow the instructions.
