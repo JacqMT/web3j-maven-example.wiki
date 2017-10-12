@@ -78,3 +78,10 @@ System.out.println(newGreeting.getValue());
 This will result in an output in the IntelliJ console that shows how the contract has changed.
 
 ![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Setting%20Contract%20Value%20Output.png?raw=true)
+
+## Viewing the Ether Activity
+As mentioned in the [monitoring page](Monitoring-Ether-Transaction-Activity) you can use Rinkeby's EtherScan tool to view the activity of your wallet and the ether transactions that have been completed. Below is what my ether activity for my particular wallet looked like at the end of the session.
+
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Rinkeby%20EtherScan%20Overview.png?raw=true)
+
+This offers a lot of high level detail on each of the transactions performed, with the opportunity to drill further down should you wish.
