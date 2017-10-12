@@ -54,6 +54,8 @@ We will pass the key and password as arguments at runtime, where the key is the 
 
 Run your program with the correct values for your Infura account and wallet as arguments, and you should see the following in your IntelliJ console.
 
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Greetings%20Output.png?raw=true)
+
 ### Setting Values on the Contracts
 The above example only generates a class with constructors and getters on the contract. In order to add a setter, add the following to the "Greeter.sol" file, below the matching getter.
 ```
@@ -74,3 +76,5 @@ Utf8String newGreeting = contract.greet().get();
 System.out.println(newGreeting.getValue());
 ```
 This will result in an output in the IntelliJ console that shows how the contract has changed.
+
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Setting%20Contract%20Value%20Output.png?raw=true)
