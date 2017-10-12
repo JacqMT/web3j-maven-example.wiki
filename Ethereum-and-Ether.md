@@ -19,3 +19,5 @@ To obtain some Ether for testing, you can request up to 18 a day from the [Rinke
 Before requesting Ether from the faucet, you will need to have created a public gist in GitHub containing the information of the Ethereum address to credit with the Ether. This is the only information that you need to enter. The content of the gist will need to be “0x” (to explicitly identify it as a hex value) and the address of your wallet. For example, checkout [my gist here](https://gist.github.com/JacqMT/a4fa17725a6bb5f52e8bd30478f8ebbd).
 
 Then, copy the URL to your gist and vist the Rinkeby faucet. Enter your URL, and select the amount of Ether you want to request. You should see the below result.
+
+![](https://github.com/JacqMT/web3j-maven-example/blob/master/tutorial-images/Rinkeby%20Faucet.png?raw=true)
