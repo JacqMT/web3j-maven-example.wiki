@@ -1,0 +1,1 @@
+[My article](https://hackernoon.com/an-introduction-to-blockchain-technology-261ffb8de) on completing this project, written from the perspective of a complete newbie to blockchain technology.
